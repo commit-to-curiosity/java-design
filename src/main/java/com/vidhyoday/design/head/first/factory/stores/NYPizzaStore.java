@@ -6,7 +6,7 @@ import com.vidhyoday.design.head.first.factory.pizzas.CheesePizza;
 import com.vidhyoday.design.head.first.factory.pizzas.ClamPizza;
 import com.vidhyoday.design.head.first.factory.pizzas.PepperoniPizza;
 import com.vidhyoday.design.head.first.factory.pizzas.Pizza;
-import com.vidhyoday.java.design.head.first.factory.pizzas.*;
+import com.vidhyoday.design.head.first.factory.pizzas.*;
 
 public class NYPizzaStore extends PizzaStore {
     @Override
